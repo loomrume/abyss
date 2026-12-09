@@ -1,0 +1,27 @@
+{
+  "description": "This interactive simulation models a mathematical billiard inside an elliptical room with perfectly mirrored walls. A point source emits thousands of light rays that bounce off the curved boundary according to the classic law of reflection. Instead of filling the space uniformly, the rays weave into caustics—bright glowing envelopes where light energy concentrates most densely.\n\nPlay with the Light\nYou can drag the light source anywhere inside the ellipse and adjust the beam direction or spread in real time to see how the reflection patterns transform. Try moving the source from the center directly onto Focus A or Focus B to watch one of the ellipse's most famous optical properties come to life.\n\nFun Fact\nWhen a light source is placed precisely at Focus A, every single ray converges at Focus B after just one bounce. This exact principle also applies to sound waves, creating famous whispering galleries—like St. Paul's Cathedral in London or the U.S. Capitol—where a quiet whisper at one focus can be heard clearly at the other across a crowded hall.",
+  "githubLogin": "onkin",
+  "kindCounts": {
+    "medium": 1,
+    "lightSource": 1,
+    "axis": 3,
+    "note": 3
+  },
+  "kinds": [
+    "axis",
+    "lightSource",
+    "medium",
+    "note"
+  ],
+  "sceneId": "bpftcn85",
+  "slug": "ellipse-billiard",
+  "stats": {
+    "elements": 8,
+    "groups": 1,
+    "paths": 800,
+    "segments": 14378,
+    "sources": 1
+  },
+  "submittedAt": "2026-12-09T13:10:31.374Z",
+  "title": "Ellipse billiard: Interactive geometry of light"
+}
