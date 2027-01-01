@@ -1,0 +1,25 @@
+{
+  "description": "This simulation traces parallel sunlight hitting a single spherical raindrop (refractive index ~1.333) and splitting into two distinct rainbow caustics.\nThe brighter upper beam (~40° to 42°) is formed by one internal reflection and creates the primary rainbow. The fainter lower beam (~51° to 54°) undergoes two internal reflections and forms the secondary rainbow. Both beams border the unlit gap between ~42° and ~51° with their red edges—this shadow zone is Alexander's dark band, an angle range where virtually no reflected light escapes the droplet.\nWhy does a real rainbow appear upside down compared to this simulation?\nHere you see light fanning out from one droplet, whereas in nature you see light coming from millions of droplets at different heights. Because steeper exit angles reach your eyes only from droplets higher up in the sky, the entire pattern flips vertically for an observer on the ground.\nFor the primary bow, higher droplets send red light (42°) to your eyes while their blue light (40°) passes over your head, and slightly lower droplets send blue light (40°) to your eyes while their red light (42°) misses below. By the same geometry, the secondary bow appears higher in the sky (51° to 54°) with blue on top and red on the bottom, leaving Alexander's dark band framed between the two red edges.",
+  "githubLogin": "onkin",
+  "kindCounts": {
+    "medium": 2,
+    "lightSource": 1,
+    "note": 3
+  },
+  "kinds": [
+    "lightSource",
+    "medium",
+    "note"
+  ],
+  "sceneId": "ia4xdsxz",
+  "slug": "raindrops",
+  "stats": {
+    "elements": 6,
+    "groups": 0,
+    "paths": 3000,
+    "segments": 8976,
+    "sources": 1
+  },
+  "submittedAt": "2026-12-31T23:56:41.109Z",
+  "title": "Rainbow Formation & Alexander's Dark Band"
+}
